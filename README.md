@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Gayatri Pawar 👋
 
-<!--
-**gayatripawar12/gayatripawar12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology graduate and aspiring AI/ML and Data Engineer from Pune, India.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** Python, SQL
+- **Data and ML:** Pandas, NumPy, scikit-learn, PyTorch
+- **Web and database:** Flask, MySQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Smart Crop Advisory](https://github.com/gayatripawar12/smart-crop-advisory)
+- [GraminGuru](https://github.com/gayatripawar12/graminguru)
+- [UPI Spending Analyzer](https://github.com/gayatripawar12/upi-spending-analyzer)
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/pawar-gayatri-dinesh-981b93259)
+- Email: gayatripawar1202@gmail.com
